@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morty Drive</title>
+<meta name="description" content="Консультации по ВУ, МВУ и A1 во Вьетнаме — пиши в Telegram">
+<script>
+/* ===== ССЫЛКА НА TELEGRAM: МЕНЯТЬ ТОЛЬКО ЭТУ СТРОКУ ===== */
+var TG = "https://t.me/m/lqsO2n5CZWE9";
+/* ======================================================== */
+if (location.search.indexOf("stay") < 0) location.replace(TG);
+</script>
+<style>
+:root{--bg:#0d1a12;--card:#13251a;--txt:#eafbe9;--mut:#9fbfa6;--acc:#3ddc84;--acc-d:#1f9e57}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--txt);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px 16px}
+.card{width:100%;max-width:380px;background:var(--card);border:1px solid #234a30;border-radius:20px;padding:28px 22px;text-align:center}
+h1{margin:0 0 4px;font-size:26px;letter-spacing:.5px}
+h1 b{color:var(--acc)}
+p{margin:0 0 20px;color:var(--mut)}
+.btn{display:block;padding:15px 18px;border-radius:14px;background:var(--acc);color:#06210f;font-weight:700;font-size:17px;text-decoration:none}
+.btn:active{background:var(--acc-d)}
+.tags{margin-top:18px;font-size:13px;color:var(--mut)}
+.spin{width:18px;height:18px;border:2px solid #2c5a3a;border-top-color:var(--acc);border-radius:50%;display:inline-block;vertical-align:-3px;margin-right:6px;animation:s 1s linear infinite}
+@keyframes s{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<main><div class="card">
+<h1>MORTY <b>DRIVE</b></h1>
+<p><span class="spin"></span>Открываем Telegram…</p>
+<a class="btn" id="go" href="#">Написать в Telegram</a>
+<div class="tags">ВУ · МВУ · A1 во Вьетнаме · Нячанг</div>
+</div></main>
+<script>document.getElementById("go").href = TG;</script>
+</body>
+</html>
